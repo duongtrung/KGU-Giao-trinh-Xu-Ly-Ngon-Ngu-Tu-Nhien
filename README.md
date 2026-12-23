@@ -5,7 +5,7 @@
 
 Sáu bài thực hành bám theo sáu chương của giáo trình. Hai notebook bổ sung giúp bạn thử mười tình huống ứng dụng tiếng Việt và kiểm chứng các phép tính trong sách. Kho có 24 tệp CSV. Bạn có thể chạy toàn bộ bài mặc định trên CPU sau khi cài môi trường.
 
-**Mã thực hành v3.1 · Giáo trình v3** — [Cài mô hình và Gradio](CAI-DAT.md) · [Kết quả kiểm thử và ví dụ nhập liệu](KIEM-THU.md)
+**Mã thực hành v4 · Giáo trình v4** — [Cài mô hình và Gradio](CAI-DAT.md) · [Kết quả kiểm thử và ví dụ nhập liệu](KIEM-THU.md)
 
 **Lần đầu mở kho** · [Cài đặt](CAI-DAT.md) → [Chạy TH01](chuong-01-tong-quan/README.md) → [Đọc kết quả theo trang sách](DOI-CHIEU-GIAO-TRINH.md)
 
