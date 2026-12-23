@@ -1,4 +1,4 @@
-# Giáo trình Xử lý ngôn ngữ tự nhiên · Thực hành QĐ152 v3
+# Giáo trình Xử lý ngôn ngữ tự nhiên · KGU
 
 **Học phần G27212** · Khoa Thông tin và Truyền thông · Trường Đại học Kiên Giang  
 **Tác giả giáo trình** · TS. Dương Trung Nghĩa (Chủ biên), ThS. Nguyễn Nhựt Quỳnh
