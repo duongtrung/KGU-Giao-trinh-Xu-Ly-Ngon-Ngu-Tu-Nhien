@@ -1,0 +1,126 @@
+ma,sentence,sentiment,tap
+PH001,thầy giảng bài rất dễ hiểu,2,huan_luyen
+PH002,cô nhiệt tình hỗ trợ sinh viên ngoài giờ,2,huan_luyen
+PH003,"môn học bổ ích, áp dụng được vào thực tế",2,huan_luyen
+PH004,giảng viên chuẩn bị bài giảng rất kỹ,2,huan_luyen
+PH005,phòng thực hành máy tính chạy ổn định,2,huan_luyen
+PH006,thầy luôn trả lời câu hỏi của sinh viên rất chu đáo,2,huan_luyen
+PH007,tài liệu học tập đầy đủ và rõ ràng,2,huan_luyen
+PH008,em rất thích cách cô tổ chức hoạt động nhóm,2,xac_thuc
+PH009,bài tập vừa sức giúp em hiểu bài hơn,2,huan_luyen
+PH010,thầy đưa nhiều ví dụ thực tế nên dễ nhớ,2,xac_thuc
+PH011,"cô vui vẻ, thân thiện với sinh viên",2,huan_luyen
+PH012,nội dung môn học được cập nhật mới,2,huan_luyen
+PH013,thư viện có nhiều sách tham khảo hay,2,huan_luyen
+PH014,giảng viên chấm bài công bằng và nhận xét cụ thể,2,kiem_tra
+PH015,các buổi thực hành rất hữu ích,2,kiem_tra
+PH016,"thầy giảng chậm rãi, dễ theo dõi",2,kiem_tra
+PH017,cô khuyến khích sinh viên đặt câu hỏi,2,huan_luyen
+PH018,lớp học có không khí sôi nổi,2,kiem_tra
+PH019,em học được nhiều kỹ năng lập trình mới,2,huan_luyen
+PH020,thầy hướng dẫn đồ án rất tận tình,2,huan_luyen
+PH021,"phòng học sạch sẽ, thoáng mát",2,xac_thuc
+PH022,cô phản hồi email của sinh viên nhanh,2,huan_luyen
+PH023,môn học giúp em định hướng nghề nghiệp,2,xac_thuc
+PH024,giảng viên có kiến thức chuyên môn sâu,2,kiem_tra
+PH025,slide bài giảng đẹp và dễ hiểu,2,xac_thuc
+PH026,thầy chia sẻ nhiều kinh nghiệm làm việc thực tế,2,xac_thuc
+PH027,cô giải thích kỹ những phần khó,2,huan_luyen
+PH028,"chương trình học hợp lý, phân bổ thời gian tốt",2,kiem_tra
+PH029,wifi ở thư viện mạnh và ổn định,2,huan_luyen
+PH030,em cảm thấy tiến bộ nhiều sau môn học này,2,huan_luyen
+PH031,thầy đúng giờ và rất có trách nhiệm,2,kiem_tra
+PH032,cô tạo điều kiện cho sinh viên làm bài bù,2,xac_thuc
+PH033,bài kiểm tra sát với nội dung đã học,2,huan_luyen
+PH034,giảng viên truyền cảm hứng cho sinh viên,2,xac_thuc
+PH035,các ví dụ minh họa rất sinh động,2,huan_luyen
+PH036,"thầy dạy hay, em mong được học thầy ở môn khác",2,kiem_tra
+PH037,cô hỗ trợ sinh viên cài đặt phần mềm rất tận tâm,2,huan_luyen
+PH038,"môn học thú vị, không bị nhàm chán",2,huan_luyen
+PH039,"thầy cho điểm rõ ràng, có thang điểm cụ thể",2,huan_luyen
+PH040,phòng máy được bảo trì thường xuyên,2,huan_luyen
+PH041,cô quan tâm đến từng sinh viên trong lớp,2,huan_luyen
+PH042,tài liệu được gửi trước buổi học nên em chuẩn bị tốt,2,huan_luyen
+PH043,thầy hướng dẫn cách tự học rất hiệu quả,2,huan_luyen
+PH044,bài giảng có nhiều video minh họa dễ hiểu,2,xac_thuc
+PH045,em rất hài lòng với môn học này,2,huan_luyen
+PH046,giảng viên thân thiện và dễ gần,2,huan_luyen
+PH047,các buổi thảo luận nhóm giúp em tự tin hơn,2,huan_luyen
+PH048,thầy giải đáp thắc mắc trên nhóm lớp nhanh chóng,2,kiem_tra
+PH049,nội dung thực hành gắn với dự án thật,2,kiem_tra
+PH050,cô dạy rất tâm huyết,2,xac_thuc
+PH051,"thầy giảng quá nhanh, em không theo kịp",0,huan_luyen
+PH052,"phòng học nóng, máy lạnh bị hỏng",0,kiem_tra
+PH053,"tài liệu ít, nhiều phần không có trong giáo trình",0,kiem_tra
+PH054,cô thường xuyên đến lớp trễ,0,huan_luyen
+PH055,bài tập quá nhiều so với thời lượng,0,huan_luyen
+PH056,máy tính phòng thực hành hay bị treo,0,huan_luyen
+PH057,thầy ít tương tác với sinh viên,0,huan_luyen
+PH058,"đề thi khó, không giống nội dung đã học",0,xac_thuc
+PH059,"slide bài giảng chữ nhỏ, khó đọc",0,huan_luyen
+PH060,cô chấm điểm không rõ ràng,0,huan_luyen
+PH061,"wifi yếu, không truy cập được tài liệu",0,xac_thuc
+PH062,"môn học nặng lý thuyết, thiếu thực hành",0,xac_thuc
+PH063,thầy không trả lời email của sinh viên,0,huan_luyen
+PH064,lớp quá đông nên khó tập trung,0,huan_luyen
+PH065,"giảng viên đọc slide, không giải thích thêm",0,kiem_tra
+PH066,"thời khóa biểu thay đổi liên tục, không báo trước",0,huan_luyen
+PH067,"máy chiếu mờ, nhìn không rõ",0,huan_luyen
+PH068,em thấy môn học khá nhàm chán,0,huan_luyen
+PH069,"cô nói nhỏ, ngồi cuối lớp không nghe được",0,kiem_tra
+PH070,thầy hay cho nghỉ học đột xuất,0,huan_luyen
+PH071,nội dung môn học lỗi thời,0,xac_thuc
+PH072,"bài kiểm tra quá dài, không đủ thời gian làm",0,kiem_tra
+PH073,"thư viện đóng cửa sớm, không có chỗ tự học",0,kiem_tra
+PH074,"thầy giải thích lan man, khó hiểu",0,kiem_tra
+PH075,phòng máy thiếu phần mềm cần thiết,0,huan_luyen
+PH076,cô không hướng dẫn cách làm đồ án,0,huan_luyen
+PH077,điểm quá trình công bố quá trễ,0,huan_luyen
+PH078,âm thanh trong phòng học bị rè,0,huan_luyen
+PH079,"thầy dạy khó hiểu, em phải tự học lại từ đầu",0,kiem_tra
+PH080,sinh viên hỏi nhưng cô trả lời qua loa,0,xac_thuc
+PH081,giáo trình có nhiều lỗi sai,0,huan_luyen
+PH082,ghế ngồi trong phòng học bị hư nhiều,0,huan_luyen
+PH083,khối lượng kiến thức quá nặng so với số tín chỉ,0,huan_luyen
+PH084,thầy thiếu nhiệt tình khi hướng dẫn thực hành,0,huan_luyen
+PH085,bài giảng không có ví dụ minh họa,0,huan_luyen
+PH086,em không hài lòng với cách đánh giá của môn học,0,xac_thuc
+PH087,nhà vệ sinh gần phòng học không sạch sẽ,0,xac_thuc
+PH088,"cô thường kết thúc buổi học sớm, chưa dạy hết nội dung",0,huan_luyen
+PH089,thầy không công bố đáp án sau khi thi,0,kiem_tra
+PH090,đồ án nhóm phân công không công bằng,0,huan_luyen
+PH091,"máy lạnh quá lạnh, không điều chỉnh được",0,xac_thuc
+PH092,thời gian thực hành quá ít,0,huan_luyen
+PH093,cô hay so sánh sinh viên với nhau làm em áp lực,0,xac_thuc
+PH094,"tài liệu tiếng anh nhiều, không có hướng dẫn",0,xac_thuc
+PH095,thầy giao bài tập nhưng không sửa,0,huan_luyen
+PH096,giờ học buổi trưa rất mệt,0,huan_luyen
+PH097,phần mềm cài đặt trong phòng máy đã cũ,0,huan_luyen
+PH098,em thấy học phí cao nhưng cơ sở vật chất kém,0,huan_luyen
+PH099,"giảng viên khó tính, ít lắng nghe ý kiến sinh viên",0,huan_luyen
+PH100,môn học trùng nhiều nội dung với môn trước,0,kiem_tra
+PH101,môn học có ba tín chỉ,1,huan_luyen
+PH102,lớp học vào sáng thứ hai,1,kiem_tra
+PH103,thầy dạy chương ba trong tuần này,1,kiem_tra
+PH104,em học môn này ở học kỳ hai,1,huan_luyen
+PH105,bài kiểm tra giữa kỳ tổ chức ở phòng máy,1,huan_luyen
+PH106,cô gửi tài liệu qua nhóm lớp,1,huan_luyen
+PH107,môn học có hai bài tập lớn,1,kiem_tra
+PH108,phòng học ở tầng ba nhà a,1,xac_thuc
+PH109,giảng viên dùng phần mềm python để minh họa,1,xac_thuc
+PH110,điểm cuối kỳ chiếm năm mươi phần trăm,1,huan_luyen
+PH111,lớp có khoảng sáu mươi sinh viên,1,huan_luyen
+PH112,thầy chia lớp thành các nhóm bốn người,1,xac_thuc
+PH113,em mong có thêm tài liệu tham khảo bằng tiếng việt,1,huan_luyen
+PH114,buổi học kéo dài ba tiết,1,huan_luyen
+PH115,môn học dùng giáo trình của khoa,1,xac_thuc
+PH116,cô cho phép nộp bài qua hệ thống trực tuyến,1,huan_luyen
+PH117,đề thi gồm phần trắc nghiệm và tự luận,1,huan_luyen
+PH118,em đề nghị tăng thêm giờ thực hành,1,huan_luyen
+PH119,sinh viên cần mang máy tính cá nhân khi đi học,1,huan_luyen
+PH120,thầy điểm danh vào đầu mỗi buổi,1,kiem_tra
+PH121,môn học có đồ án cuối kỳ,1,xac_thuc
+PH122,lớp học tạm chuyển sang phòng khác trong tuần tới,1,huan_luyen
+PH123,giảng viên dạy cả lý thuyết và thực hành,1,huan_luyen
+PH124,em chưa có ý kiến gì thêm,1,kiem_tra
+PH125,môn này là môn bắt buộc của ngành,1,huan_luyen

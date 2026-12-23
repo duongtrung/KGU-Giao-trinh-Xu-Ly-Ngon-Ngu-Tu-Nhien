@@ -1,0 +1,11 @@
+# Tất cả nhánh tùy chọn. Xem CAI-DAT.md để cài PyTorch CPU trước.
+-r requirements-gradio.txt
+torch==2.8.0
+transformers==4.57.3
+sentence-transformers==5.1.2
+sentencepiece==0.2.3
+tokenizers==0.22.2
+safetensors==0.8.0
+pyarrow==27.0.0
+underthesea==9.5.0
+requests==2.34.2

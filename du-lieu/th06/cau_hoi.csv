@@ -1,0 +1,5 @@
+ma,cau_hoi,dap_an
+Q1,Tách từ trong tiếng Việt là gì?,"Tách từ là xác định ranh giới từ, ghép các âm tiết thuộc cùng một từ lại với nhau, ví dụ học sinh là một từ gồm hai âm tiết."
+Q2,TF-IDF đánh giá điều gì?,TF-IDF đo mức độ quan trọng của một từ đối với một văn bản: từ xuất hiện nhiều trong văn bản nhưng ít xuất hiện trong các văn bản khác có trọng số cao.
+Q3,Vì sao phải tách tập kiểm tra trước khi huấn luyện mô hình?,Để đánh giá khách quan mô hình trên dữ liệu chưa thấy và tránh rò rỉ dữ liệu; tập kiểm tra không được dùng khi huấn luyện hay chọn tham số.
+Q4,Embedding của từ là gì?,"Embedding là biểu diễn từ bằng một vec-tơ số thực dày đặc, số chiều nhỏ, học từ dữ liệu; các từ gần nghĩa có vec-tơ gần nhau."

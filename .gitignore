@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+ket-qua/
+ket_qua_TH01/
+do_an_nlp/
+*.joblib
+phan_tich_loi*.csv
+*.pyc
+.env
+*.pkl
+.ipython/
+.jupyter/
+.venv-*/
+*.log

@@ -1,0 +1,21 @@
+ma,tieu_de,noi_dung
+F01,Cách tính điểm học phần,"Điểm học phần = 0,10 × điểm chuyên cần và đóng góp + 0,40 × điểm thực hành + 0,50 × điểm đồ án. Các điểm thành phần tính theo thang 10."
+F02,Điểm thực hành,Có 05 bài thực hành và báo cáo ứng với chương 1 đến chương 5. Điểm thực hành là trung bình cộng 05 bài; mỗi bài tương ứng 8% điểm học phần.
+F03,Đồ án cuối kỳ,"Đồ án cuối kỳ chiếm 50% điểm học phần, làm theo nhóm, gồm sản phẩm ứng dụng, demo và hỏi đáp cá nhân. Mỗi nhóm chọn một hướng: phân tích cảm xúc, chấm câu trả lời ngắn hoặc tìm kiếm ngữ nghĩa, gợi ý phim."
+F04,Tiêu chí chấm đồ án,"Đồ án chấm theo Rubric 3 gồm sáu tiêu chí: bài toán và dữ liệu 15%, quy trình và phương án cơ sở 20%, mô hình tiền huấn luyện 15%, đánh giá và phân tích lỗi 20%, sản phẩm và báo cáo 15%, đóng góp và hỏi đáp cá nhân 15%."
+F05,Sử dụng công cụ AI,"Việc sử dụng công cụ AI phải được khai báo: dùng công cụ nào, cho phần việc nào và đã kiểm tra kết quả ra sao. Mỗi thành viên phải giải thích được phần việc của mình."
+F06,Dữ liệu cá nhân và dữ liệu nhạy cảm,Dữ liệu phải có nguồn và quyền sử dụng rõ ràng; loại bỏ thông tin cá nhân không cần thiết. Không đưa dữ liệu nhạy cảm lên dịch vụ AI công cộng.
+F07,Chia tập dữ liệu,"Tách tập huấn luyện, xác thực và kiểm tra. Chỉ dùng tập xác thực để lựa chọn mô hình; tập kiểm tra dùng một lần để báo cáo kết quả."
+F08,Rò rỉ dữ liệu,"Rò rỉ dữ liệu xảy ra khi thông tin của tập kiểm tra lọt vào quá trình huấn luyện, ví dụ học từ vựng TF-IDF trên toàn bộ dữ liệu. Kết quả khi đó cao hơn thực tế."
+F09,Chuẩn hóa Unicode tiếng Việt,Một chữ có dấu có thể được mã hóa dựng sẵn (NFC) hoặc tổ hợp (NFD); hai chuỗi trông giống hệt nhau nhưng máy tính so sánh là khác nhau. Cần chuẩn hóa về NFC trước khi xử lý.
+F10,Tách từ tiếng Việt,"Tiếng Việt viết cách nhau theo âm tiết, một từ có thể gồm nhiều âm tiết như sinh viên. Tách từ là xác định ranh giới từ, có thể dùng thuật toán so khớp dài nhất."
+F11,TF-IDF,TF-IDF đánh trọng số cho từ: từ xuất hiện nhiều trong một văn bản nhưng hiếm trong các văn bản khác có trọng số cao; từ xuất hiện ở mọi văn bản có trọng số thấp.
+F12,Độ tương đồng cosine,"Cosine đo góc giữa hai vec-tơ văn bản; giá trị càng gần 1 thì hai văn bản càng giống nhau. Dùng để so sánh văn bản, tìm kiếm và gợi ý."
+F13,Perplexity,Perplexity đánh giá mô hình ngôn ngữ trên tập kiểm tra; perplexity càng thấp thì mô hình càng ít bối rối khi dự đoán từ tiếp theo.
+F14,Làm trơn Laplace,Mô hình N-gram gán xác suất bằng 0 cho các cụm từ chưa gặp trong dữ liệu huấn luyện. Làm trơn Laplace cộng thêm 1 vào mọi tần số để không có xác suất nào bằng 0.
+F15,Độ đo cho dữ liệu mất cân bằng,"Khi một lớp có rất ít mẫu, độ chính xác dễ gây hiểu lầm. Nên dùng macro-F1, tức trung bình F1 của các lớp, và xem ma trận nhầm lẫn."
+F16,Embedding,"Embedding biểu diễn từ hoặc câu bằng vec-tơ số thực dày đặc, số chiều nhỏ, học từ dữ liệu; các từ gần nghĩa có vec-tơ gần nhau."
+F17,Attention và Transformer,"Cơ chế attention cho phép mỗi từ tổng hợp thông tin từ các từ khác trong câu theo trọng số. Transformer xây dựng trên attention và là nền tảng của BERT, GPT."
+F18,Prompt zero-shot và few-shot,Prompt zero-shot chỉ mô tả nhiệm vụ; prompt few-shot đưa thêm vài ví dụ mẫu gồm đầu vào và đầu ra để mô hình làm theo.
+F19,Ảo giác của mô hình ngôn ngữ lớn,"LLM có thể sinh ra thông tin nghe hợp lý nhưng sai hoặc không có thật, gọi là ảo giác. Cần kiểm chứng đầu ra với nguồn đáng tin cậy."
+F20,Nộp notebook,"Trước khi nộp, chạy lại toàn bộ notebook từ đầu trong một phiên mới để chắc chắn không lỗi; ghi phiên bản thư viện, hướng dẫn chạy và trích dẫn nguồn dữ liệu, mô hình."

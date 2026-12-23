@@ -1,0 +1,10 @@
+# Giao diện cục bộ với dữ liệu trong kho, Python 3.12
+-r requirements-notebook.txt
+gradio==5.49.1
+gradio-client==1.13.3
+httpx[socks]==0.28.1
+huggingface-hub==0.36.2
+fastapi==0.141.1
+pydantic==2.11.10
+starlette==0.52.1
+uvicorn==0.52.1

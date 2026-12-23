@@ -1,0 +1,49 @@
+ma_bai,ma,tra_loi,nhan,tap
+B01,Q1,"Là xác định ranh giới giữa các từ, gom các âm tiết của cùng một từ lại với nhau",1,xac_thuc
+B02,Q1,"Ghép các âm tiết thành từ, ví dụ sinh viên là một từ",1,xac_thuc
+B03,Q1,Chia câu thành các từ có nghĩa vì một từ tiếng Việt có thể gồm nhiều tiếng,1,kiem_tra
+B04,Q1,Xác định chỗ bắt đầu và kết thúc của mỗi từ trong câu,1,xac_thuc
+B05,Q1,"Nhóm các tiếng đi liền nhau tạo thành một từ, như học_sinh",1,kiem_tra
+B06,Q1,Xác định ranh giới từ,1,kiem_tra
+B07,Q1,Tách câu thành các âm tiết bằng dấu cách,0,xac_thuc
+B08,Q1,Là bỏ dấu thanh khỏi chữ tiếng Việt,0,xac_thuc
+B09,Q1,Chuyển chữ hoa thành chữ thường,0,kiem_tra
+B10,Q1,Tách văn bản thành các câu,0,kiem_tra
+B11,Q1,Là ghép các từ lại với nhau thành câu hoàn chỉnh,0,kiem_tra
+B12,Q1,Không biết,0,xac_thuc
+B13,Q2,Đo độ quan trọng của từ trong một văn bản so với cả kho văn bản,1,xac_thuc
+B14,Q2,Từ lặp lại nhiều trong văn bản này mà hiếm ở văn bản khác thì được trọng số lớn,1,kiem_tra
+B15,Q2,"Cho biết từ có quan trọng với tài liệu hay không, từ phổ biến ở mọi tài liệu thì trọng số thấp",1,kiem_tra
+B16,Q2,Kết hợp tần suất từ và tần suất văn bản nghịch đảo để tính trọng số cho từ,1,xac_thuc
+B17,Q2,"Trọng số của từ, cao khi từ đặc trưng cho văn bản",1,kiem_tra
+B18,Q2,Đánh giá từ nào quan trọng trong văn bản,1,xac_thuc
+B19,Q2,Đếm số lần từ xuất hiện trong văn bản,0,xac_thuc
+B20,Q2,Đo độ dài của văn bản,0,xac_thuc
+B21,Q2,Từ xuất hiện trong nhiều văn bản khác sẽ có trọng số cao,0,kiem_tra
+B22,Q2,Dùng để tách từ tiếng Việt,0,kiem_tra
+B23,Q2,Mức độ quan trọng của văn bản đối với người đọc,0,xac_thuc
+B24,Q2,Xác suất của một câu,0,kiem_tra
+B25,Q3,Để biết mô hình hoạt động thế nào với dữ liệu mới chưa gặp,1,xac_thuc
+B26,Q3,"Tránh rò rỉ dữ liệu, nhờ vậy kết quả đánh giá mới đáng tin",1,kiem_tra
+B27,Q3,Nếu dùng chung dữ liệu để học và để kiểm tra thì điểm sẽ cao giả tạo,1,xac_thuc
+B28,Q3,"Để đánh giá khách quan, không để mô hình nhìn thấy đề thi trước",1,kiem_tra
+B29,Q3,Kiểm tra mô hình trên dữ liệu chưa thấy để đánh giá khách quan,1,kiem_tra
+B30,Q3,Để đánh giá đúng năng lực thật của mô hình chứ không phải khả năng học thuộc,1,xac_thuc
+B31,Q3,Để mô hình học được nhiều dữ liệu hơn,0,kiem_tra
+B32,Q3,Để huấn luyện nhanh hơn,0,kiem_tra
+B33,Q3,Để dùng tập kiểm tra chọn tham số tốt nhất cho mô hình,0,xac_thuc
+B34,Q3,Vì tập kiểm tra có nhiều nhiễu,0,kiem_tra
+B35,Q3,Để có thêm dữ liệu huấn luyện,0,xac_thuc
+B36,Q3,Tập kiểm tra giúp mô hình tốt hơn trong lúc huấn luyện,0,xac_thuc
+B37,Q4,"Biểu diễn mỗi từ bằng một vec-tơ số thực ngắn, từ cùng nghĩa thì vec-tơ gần nhau",1,xac_thuc
+B38,Q4,Vec-tơ dày đặc học từ dữ liệu để mô tả nghĩa của từ,1,xac_thuc
+B39,Q4,Cách ánh xạ từ thành vec-tơ sao cho từ đồng nghĩa nằm gần nhau trong không gian,1,xac_thuc
+B40,Q4,Mã hóa từ thành dãy số thực mang thông tin ngữ nghĩa,1,kiem_tra
+B41,Q4,"Mỗi từ ứng với một điểm trong không gian nhiều chiều, nghĩa gần thì điểm gần",1,kiem_tra
+B42,Q4,Vec-tơ biểu diễn nghĩa của từ,1,kiem_tra
+B43,Q4,Là vec-tơ one-hot có đúng một phần tử bằng 1,0,xac_thuc
+B44,Q4,Là bảng đếm số lần xuất hiện của từ,0,xac_thuc
+B45,Q4,Biểu diễn từ bằng vec-tơ thưa có số chiều bằng kích thước từ vựng,0,kiem_tra
+B46,Q4,Là cách tách từ,0,xac_thuc
+B47,Q4,Là mô hình ngôn ngữ lớn,0,kiem_tra
+B48,Q4,Là chuẩn hóa văn bản,0,kiem_tra

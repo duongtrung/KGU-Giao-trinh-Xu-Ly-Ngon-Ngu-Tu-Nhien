@@ -1,0 +1,33 @@
+nghien_cuu,mo_hinh,dieu_kien,do_do,gia_tri,nguon,muc_v3,bang_v3,trang_v3
+ViMD,wav2vec2-base-vi-vlsp2020 · trước,Bắc,WER,13.64,https://aclanthology.org/2024.emnlp-main.426/,1.4.5,1.24a,32
+ViMD,wav2vec2-base-vi-vlsp2020 · trước,Trung,WER,19.26,https://aclanthology.org/2024.emnlp-main.426/,1.4.5,1.24a,32
+ViMD,wav2vec2-base-vi-vlsp2020 · trước,Nam,WER,14.81,https://aclanthology.org/2024.emnlp-main.426/,1.4.5,1.24a,32
+PhoASR,ChunkFormer-large-vi,Chuẩn hóa,WER,6.89,https://aclanthology.org/2026.findings-eacl.345/,3.5.1,3.17a,102
+PhoASR,ChunkFormer-large-vi,Nguyên dạng,WER,32.43,https://aclanthology.org/2026.findings-eacl.345/,3.5.1,3.17a,102
+PhoASR,PhoASR-whisper-small-3100h,Chuẩn hóa,WER,8.20,https://aclanthology.org/2026.findings-eacl.345/,3.5.1,3.17a,102
+PhoASR,PhoASR-whisper-small-3100h,Nguyên dạng,WER,11.70,https://aclanthology.org/2026.findings-eacl.345/,3.5.1,3.17a,102
+ViGoEmotions,ViSoBERT,Giữ emoji,Macro-F1,62.33,https://aclanthology.org/2026.eacl-long.129/,4.2.1,4.3a,117
+ViGoEmotions,ViSoBERT,Mô tả emoji,Macro-F1,62.01,https://aclanthology.org/2026.eacl-long.129/,4.2.1,4.3a,117
+ViGoEmotions,PhoBERT-base-v2,Giữ emoji,Macro-F1,57.03,https://aclanthology.org/2026.eacl-long.129/,4.2.1,4.3a,117
+ViGoEmotions,PhoBERT-base-v2,Mô tả emoji,Macro-F1,60.08,https://aclanthology.org/2026.eacl-long.129/,4.2.1,4.3a,117
+VIVID,Vistral-7B-Chat,0 ví dụ,Điểm 0–5,0.35,https://aclanthology.org/2026.lrec-1.422/,5.4.2,5.17a,174
+VIVID,Vistral-7B-Chat,3 ví dụ,Điểm 0–5,0.70,https://aclanthology.org/2026.lrec-1.422/,5.4.2,5.17a,174
+VIVID,GPT-4o,0 ví dụ,Điểm 0–5,2.46,https://aclanthology.org/2026.lrec-1.422/,5.4.2,5.17a,174
+VIVID,GPT-4o,3 ví dụ,Điểm 0–5,2.04,https://aclanthology.org/2026.lrec-1.422/,5.4.2,5.17a,174
+Bahnar,DPR-XM,1,Recall@k,47.43,https://aclanthology.org/2026.aacl-long.59/,6.5.1,6.14a,214
+Bahnar,DPR-XM,10,Recall@k,72.21,https://aclanthology.org/2026.aacl-long.59/,6.5.1,6.14a,214
+Bahnar,XLM-R + IBM1,1,Recall@k,51.62,https://aclanthology.org/2026.aacl-long.59/,6.5.1,6.14a,214
+Bahnar,XLM-R + IBM1,10,Recall@k,64.02,https://aclanthology.org/2026.aacl-long.59/,6.5.1,6.14a,214
+ViMD,wav2vec2-base-vi-vlsp2020 · sau,Bắc,WER,12.17,https://aclanthology.org/2024.emnlp-main.426/,1.4.5,1.24a,32
+ViMD,wav2vec2-base-vi-vlsp2020 · sau,Trung,WER,17.19,https://aclanthology.org/2024.emnlp-main.426/,1.4.5,1.24a,32
+ViMD,wav2vec2-base-vi-vlsp2020 · sau,Nam,WER,15.08,https://aclanthology.org/2024.emnlp-main.426/,1.4.5,1.24a,32
+ViKhoMT,M2M100,K’Ho → Việt,BLEU,60.50,https://aclanthology.org/2026.lrec-1.687/,2.4.2,,60
+ViKhoMT,M2M100,Việt → K’Ho,BLEU,56.42,https://aclanthology.org/2026.lrec-1.687/,2.4.2,,60
+DRiLL,BM25,Kiểm tra kín,Recall,0.3830,https://aclanthology.org/2025.vlsp-1.16/,5.3.4,,170
+DRiLL,Hai bước,Kiểm tra kín,Recall,0.6253,https://aclanthology.org/2025.vlsp-1.16/,5.3.4,,170
+ViLegalLM,Qwen3-1.7B-Base,ALQAC-MCQ,Macro-F1,85.03,https://aclanthology.org/2026.findings-acl.1801/,5.3.4,5.15a,170
+ViLegalLM,ViLegalQwen3-1.7B-Base,ALQAC-MCQ,Macro-F1,88.92,https://aclanthology.org/2026.findings-acl.1801/,5.3.4,5.15a,170
+Mai2026,Qwen2.5-7B-Instruct · Chỉ dẫn,Toán rời rạc,MAE,2.673,https://doi.org/10.33022/ijcs.v15i6.5276,6.3.2,,202
+Mai2026,Qwen2.5-7B-Instruct · Chỉ dẫn,Toán rời rạc,Kappa bậc hai,0.0357,https://doi.org/10.33022/ijcs.v15i6.5276,6.3.2,,202
+Mai2026,Qwen2.5-7B-Instruct · QLoRA,Toán rời rạc,MAE,1.218,https://doi.org/10.33022/ijcs.v15i6.5276,6.3.2,,202
+Mai2026,Qwen2.5-7B-Instruct · QLoRA,Toán rời rạc,Kappa bậc hai,0.3829,https://doi.org/10.33022/ijcs.v15i6.5276,6.3.2,,202

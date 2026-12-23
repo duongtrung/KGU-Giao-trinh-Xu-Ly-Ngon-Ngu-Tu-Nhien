@@ -1,0 +1,17 @@
+truy_van,lien_quan
+điểm đồ án chiếm bao nhiêu phần trăm tổng điểm,F01|F03
+mỗi bài thực hành được tính mấy phần trăm điểm,F02
+nhóm em có thể làm đề tài gợi ý phim không,F03
+có được dùng ChatGPT khi làm bài không,F05
+vì sao không được dùng tập kiểm tra để chọn tham số,F07|F08
+chữ có dấu nhìn giống nhau nhưng máy so sánh lại khác,F09
+từ có mặt trong hầu hết tài liệu thì trọng số thấp,F11
+đo mức độ bối rối của mô hình ngôn ngữ,F13
+cụm từ chưa gặp bị gán xác suất bằng không,F14
+lớp trung tính quá ít mẫu thì nên dùng độ đo nào,F15
+mô hình bịa ra thông tin không có thật,F19
+đưa vài ví dụ mẫu vào câu lệnh gửi cho mô hình,F18
+biểu diễn từ bằng vec-tơ dày đặc,F16
+cần làm gì với notebook trước khi nộp bài,F20
+tiêu chí chấm điểm đồ án gồm những gì,F04
+có được đưa dữ liệu của sinh viên lên công cụ AI trực tuyến không,F06
